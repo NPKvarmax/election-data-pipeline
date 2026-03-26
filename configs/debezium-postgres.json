@@ -1,0 +1,14 @@
+{
+    "name": "election-postgres-connector",
+    "config": {
+        "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+        "database.hostname": "postgres",
+        "database.port": "5432",
+        "database.user": "election_user",
+        "database.password": "election_password",
+        "database.dbname": "election_db",
+        "database.server.name": "election_server",
+        "plugin.name": "pgoutput",
+        "table.include.list": "public.votes"
+    }
+}
