@@ -1,0 +1,13 @@
+# Mac system files
+.DS_Store
+
+# Python cache and environments
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Data and logs (Never commit huge data files or logs!)
+*.csv
+*.log
+*.sql.gz
